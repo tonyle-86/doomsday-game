@@ -1,15 +1,15 @@
 {
   "files": {
     "main.css": "/doomsday-game/static/css/main.e6c13ad2.css",
-    "main.js": "/doomsday-game/static/js/main.4295d5e4.js",
+    "main.js": "/doomsday-game/static/js/main.bf82a23e.js",
     "static/js/453.a21a4af6.chunk.js": "/doomsday-game/static/js/453.a21a4af6.chunk.js",
     "index.html": "/doomsday-game/index.html",
     "main.e6c13ad2.css.map": "/doomsday-game/static/css/main.e6c13ad2.css.map",
-    "main.4295d5e4.js.map": "/doomsday-game/static/js/main.4295d5e4.js.map",
+    "main.bf82a23e.js.map": "/doomsday-game/static/js/main.bf82a23e.js.map",
     "453.a21a4af6.chunk.js.map": "/doomsday-game/static/js/453.a21a4af6.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.e6c13ad2.css",
-    "static/js/main.4295d5e4.js"
+    "static/js/main.bf82a23e.js"
   ]
 }
