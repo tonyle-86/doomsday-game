@@ -267,12 +267,12 @@ export default function DayGuessingGame() {
 
       <div style={styles.container}>
         <header style={styles.header}>
-          <img src='/images/logo.png' alt='Doomsday logo' width='100px'/>
+          <img src={`${process.env.PUBLIC_URL}/images/logo.png`} alt='Doomsday logo' width='100px'/>
         </header>
 
         <div style={styles.controls}>
           <div style={styles.field}>
-            <label htmlFor="range" style={styles.label}>
+            <label htmlFor="range" style={styles.label}>§
               Range
             </label>
             <select
